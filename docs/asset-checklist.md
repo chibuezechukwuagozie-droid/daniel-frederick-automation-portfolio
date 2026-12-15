@@ -12,15 +12,15 @@
 | Project 01 — WhatsApp AI Knowledge Assistant | `whatsapp-knowledge-assistant.png` | Real n8n canvas evidence, accompanied by a clean accessible system diagram and plain-language explanation. Featured first. |
 | Project 02 — WhatsApp Text and Audio Routing Agent | `whatsapp-text-audio-routing.png` | Real canvas evidence showing the text/audio branch and response path. |
 | Project 03 — Automated Content Research and Generation Engine | `content-research-engine.png` | Real canvas evidence. Explicitly explain the draft/review email checkpoint and that it does **not** auto-publish. |
-| Project 04 — Research-Backed Content Generator | No project-specific screenshot supplied yet | Use a clearly labeled diagrammatic stand-in based only on the confirmed Google Sheets → Tavily → Groq/content flow until matching evidence is supplied. Do not use another project's screenshot. |
-| Project 05 — Client Booking and Gmail Draft Agent | No project-specific screenshot supplied yet | Use a clearly labeled diagrammatic stand-in based on the confirmed client-record lookup, enquiry logging and Gmail draft preparation flow until matching evidence is supplied. Do not expose real client rows. |
-| Project 06 — Lead Follow-up and Calendar Scheduling Agent | No project-specific screenshot supplied yet | Use a clearly labeled diagrammatic stand-in based on the confirmed conversational qualification and calendar availability coordination flow until matching evidence is supplied. Do not expose real contact or calendar data. |
+| Project 04 — Research-Backed Content Generator | No matching screenshot supplied | Use the explanatory architecture draft in `content-facts.md`, labeled as a diagram—not an actual n8n screenshot. |
+| Project 05 — Client Booking and Gmail Draft Agent | No matching screenshot supplied | Use the explanatory architecture draft in `content-facts.md`; make the Gmail draft review checkpoint visible. |
+| Project 06 — Lead Follow-up and Calendar Scheduling Agent | No matching screenshot supplied | Use the explanatory architecture draft in `content-facts.md`; explicitly mark the booking/handoff details that have not been confirmed. |
 | Project 07 — Telegram Voice-to-Action Executive Assistant | `telegram-voice-assistant.png` | Real canvas evidence; explain transcription, contact lookup and Gmail action in human language. Confirm whether each email path prepares or sends before making a stronger claim. |
-| Project 08 — Meeting Transcript to Notion Tasks | `meeting-to-notion.png` | Real canvas evidence showing transcript processing, structured task extraction, validation and Notion page creation. |
+| Project 08 — Meeting Transcript to Notion Tasks | `meeting-to-notion.png` | Real canvas evidence showing Drive transcript processing, structured task extraction, validation and Notion page creation. |
 | Project 09 — DannyEditsStudio Website AI Agent | `website-chat-assistant.png` | Real workflow canvas only; pair with a separate-site label and the approved live example link. Do not copy the existing site's visual design. |
 | Additional workflow experiment | `lead-follow-up-agent.png` | Keep separate from the nine case studies. Caption as “Webhook-Based Contact Lookup & Gmail Workflow”; do not mislabel it as project 05 or 06. |
-| Testimonial / trust section | `bubeshub-testimonial-evidence.jpg` | Prefer typeset quote, not the screenshot. Use only the approved wording and company attribution below; do not show the client's image or name. |
-| Design work (secondary) | No approved design samples identified yet | Keep the section out of the first release or use a restrained “samples to be added” stand-in until Daniel supplies selected work and permission for any client names/material. |
+| Testimonial / trust section | `bubeshub-testimonial-evidence.jpg` | Prefer typeset quote, not screenshot. Use only approved wording and company attribution below; do not show the client's image or name. |
+| Design work (secondary) | No approved design samples identified yet | Keep out of the first release or use a restrained “samples to be added” stand-in until Daniel supplies selected work and permission for any client names/material. |
 
 ## Portrait files prepared
 
@@ -47,17 +47,7 @@ Prepared files in the session `files/portfolio-assets/` folder:
 - `daniel-frederick-portrait.webp`
 - `daniel-frederick-portrait-close.webp`
 
-The screenshots are evidence of workflow structure, not proof of client impact or quantified outcomes. The accessible redrawn diagrams are intended to explain the systems; they must not be presented as screenshots of actual n8n canvases.
-
-## Exact additional visual evidence requested
-
-If available, upload up to three n8n canvas screenshots matching these systems. Before sending, blur tokens, credentials, workflow/workspace URLs, browser tabs, private client rows, email addresses, calendar events and other private account details.
-
-1. **Project 04 — Research-Backed Content Generator:** show the workflow from Google Sheets topic input through Tavily research to the Groq-generated content output.
-2. **Project 05 — Client Booking and Gmail Draft Agent:** show client lookup in Google Sheets, enquiry handling/logging and preparation of Gmail follow-up drafts.
-3. **Project 06 — Lead Follow-up and Calendar Scheduling Agent:** show conversational lead qualification, business-information lookup and Google Calendar availability/scheduling coordination.
-
-If a matching capture is unavailable, the diagrammatic stand-ins above are the planned alternative; all three projects remain in the portfolio.
+Projects 04–06 are intentionally represented by explanatory Mermaid architecture drafts in `content-facts.md`, based only on confirmed descriptions. They are documentation diagrams, not screenshots or exact reproductions of n8n canvases. When website implementation is approved at Gate 3, redraw them as accessible, responsive diagrams and retain text explanations for screen-reader and reduced-motion users.
 
 ## Testimonial permission
 
@@ -69,8 +59,8 @@ If a matching capture is unavailable, the diagrammatic stand-ins above are the p
 
 ## Still outstanding
 
-- [ ] Daniel's Gate 2 approval of this placement plan and crops.
-- [ ] Matching evidence for projects 04, 05 and 06, if available.
+- [ ] Daniel's Gate 2 approval of this placement plan and crops, after the Gate 1 research/direction stage is resolved.
+- [x] Daniel confirmed no additional screenshots for projects 04, 05 and 06 are available now; use labeled architecture diagrams for those projects.
 - [ ] Confirm permission for any graphic-design samples and named clients/material (New Life Hospital, Bubeshub, automotive, real estate/investment work) before use.
 - [ ] No logo file has been identified; omit it or use a text wordmark until supplied/approved.
 - [ ] Final privacy review before media is added to the public repository or site.
