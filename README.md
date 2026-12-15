@@ -21,4 +21,22 @@ A documentation-first project for Daniel Frederick's professional portfolio. The
 - [Asset checklist](docs/asset-checklist.md)
 - [Decision log](docs/decisions.md)
 
-This repository is intentionally documentation-only at this stage.
+## Implementation
+
+The site is a dependency-free static build that produces 16 HTML pages:
+
+- Home
+- Work index
+- Nine project case studies
+- Process explorer
+- Automation Lab
+- Design
+- About
+- Contact / project brief
+
+```sh
+npm run build
+npm run preview
+```
+
+The preview runs locally at `http://localhost:4173`. Deploy `dist/` to Netlify. No model API, secret or server-side webhook is required for the current build; the project brief creates pre-filled email and WhatsApp drafts in the visitor's chosen app.

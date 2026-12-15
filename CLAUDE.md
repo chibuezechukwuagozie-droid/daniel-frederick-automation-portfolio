@@ -10,8 +10,9 @@
 
 ## Approval gates and working rules
 
-- **No website code until Gate 3**: Daniel must approve the copy and homepage plus one case-study preview by replying exactly `APPROVED`.
-- Gate 1 research and creative direction require Daniel's approval before proceeding beyond research; Gate 2 covers the asset plan; Gate 4 is desktop/mobile review; Gate 5 is final approval.
+- Implementation authorization recorded 2026-12-15: Daniel explicitly authorized proceeding with the complete implementation despite pending external reference research.
+- Gate 1 remains a research/direction review, but the latest instruction overrides the earlier "no code until Gate 3" delay.
+- Gate 2 covers asset plan/privacy approval; Gate 4 is desktop/mobile review; Gate 5 is final approval.
 - Do not invent clients, commissioned work, measurable results, testimonials, qualifications, awards, years of experience or project status.
 - Personal projects must not be presented as commissioned client work.
 - Use real screenshots only after removing credentials and private account information. Do not fabricate screenshots or images of Daniel's work.
