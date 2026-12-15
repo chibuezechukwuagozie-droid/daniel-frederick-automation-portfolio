@@ -40,6 +40,10 @@ Repeated attempts to load the three named references and eight additional candid
 
 Prepared crops exist in the session workspace but are not committed to the public repository. Keep them private until Gate 2 approval and privacy review. Additional exact project screenshots are needed for projects 04 (Research-Backed Content Generator), 05 (Client Booking and Gmail Draft Agent), and 06 (Lead Follow-up and Calendar Scheduling Agent). Use labelled diagrams if captures are unavailable; do not fabricate screenshots. The existing extra webhook experiment is not a substitute.
 
+## 2026-12-15 — Explanatory diagrams for projects 04–06
+
+Daniel confirmed screenshots are unavailable for projects 04, 05 and 06 and requested that these projects remain represented with clean, professional architecture diagrams. Added explanatory Mermaid drafts in `docs/content-facts.md`, labeled as diagrams rather than n8n screenshots. For project 05, the Gmail draft review by a person is confirmed. For projects 04 and 06, the supplied facts do not confirm a human review/publication or booking handoff; diagrams explicitly mark those details as unspecified rather than inventing them. Redraw as accessible responsive site diagrams only after Gate 3 approval.
+
 ## 2026-12-15 — Repository creation
 
 Created a new public, empty repository: `chibuezechukwuagozie-droid/daniel-frederick-automation-portfolio`. No README, `.gitignore` or licence was initialized. It is separate from the DannyEditsStudio repository. This initial documentation commit is not website code.
