@@ -2,7 +2,7 @@
 
 **Status: Blocked — no websites were successfully loaded or verified. Gate 1 is not complete.**
 
-The research brief asks for at least ten real, relevant websites and verified URLs, with observations on visual identity, typography, purposeful motion, scrolling interactions, project storytelling, workflow demonstrations, navigation and accessibility. The required first-hand review is still not possible: all browser and page-fetch attempts returned DNS name-resolution failures (`ERR_NAME_NOT_RESOLVED` / “No address associated with hostname”). This means there are no verified visual, interaction or accessibility findings to report. The notes below are candidate review lenses only, not site evaluations.
+The research brief asks for at least ten real, relevant websites and verified URLs, with observations on visual identity, typography, purposeful motion, scrolling interactions, project storytelling, workflow demonstrations, navigation and accessibility. The required first-hand review is still not possible: direct browser navigation, page fetch, search and an alternate read-only page retrieval route all returned DNS name-resolution failures (`ERR_NAME_NOT_RESOLVED` / “No address associated with hostname”). This means there are no verified visual, interaction or accessibility findings to report. The notes below are candidate review lenses only, not site evaluations.
 
 ## Candidates attempted — none verified
 
