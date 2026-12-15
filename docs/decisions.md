@@ -22,7 +22,7 @@ Daniel explicitly replaced the earlier forest/champagne/copper palette with midn
 
 ## 2026-12-15 — Additional workflow evidence
 
-The 2 December webhook/contact lookup/Gmail screenshot is an additional workflow experiment, not a standalone case study among the nine. Keep it separate and caption only what Daniel described.
+The 2 December webhook/contact lookup/Gmail screenshot is an additional workflow experiment, not a standalone case study among the nine. Keep it separate and caption only what Daniel described. Do not use it to stand in for projects 05 or 06.
 
 ## 2026-12-15 — Testimonial permission
 
@@ -34,7 +34,11 @@ Use the supplied email, LinkedIn, X and WhatsApp URLs. Facebook was supplied as 
 
 ## 2026-12-15 — Research access limitation
 
-Attempts to open reference sites and web search failed with DNS name-resolution errors. No sites were reviewed or verified. Gate 1 remains blocked; do not state otherwise. Retry when browsing/network DNS works or when Daniel provides alternative access/URLs.
+Repeated attempts to load the three named references and eight additional candidate websites failed with DNS name-resolution errors. Eleven URLs were attempted in this retry and none verified. Research remains pending; candidate descriptions are not evaluations. Continue documentation and asset collection while browsing is unavailable. Do not claim Gate 1 is done.
+
+## 2026-12-15 — Asset evidence gaps and publication boundary
+
+Prepared crops exist in the session workspace but are not committed to the public repository. Keep them private until Gate 2 approval and privacy review. Additional exact project screenshots are needed for projects 04 (Research-Backed Content Generator), 05 (Client Booking and Gmail Draft Agent), and 06 (Lead Follow-up and Calendar Scheduling Agent). Use labelled diagrams if captures are unavailable; do not fabricate screenshots. The existing extra webhook experiment is not a substitute.
 
 ## 2026-12-15 — Repository creation
 
