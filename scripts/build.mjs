@@ -39,7 +39,8 @@ const esc = (value = "") =>
 
 const pathFor = (depth, path) => `${"../".repeat(depth)}${path}`;
 const assetFor = (depth, filename) => pathFor(depth, `assets/${filename}`);
-const titleFor = (title) => `${title} | Daniel Frederick`;
+const titleFor = (title) =>
+  title.includes("Daniel Frederick") ? title : `${title} | Daniel Frederick`;
 
 function header(depth, current) {
   const nav = [
